@@ -1,0 +1,56 @@
+body.about-page:not(.is-particle-mode) {
+  color-scheme: dark;
+  background-color: #070707;
+  background-image: linear-gradient(rgba(255,23,63,.1) 1px, transparent 1px), linear-gradient(90deg, rgba(255,23,63,.1) 1px, transparent 1px);
+  background-size: 55px 55px;
+  color: #fff3f4;
+}
+.about-page a { color: #ff7892; }
+.about-page a:focus-visible { outline: 3px solid #ff7892; outline-offset: 3px; }
+.about-page .legal-header { border-color: #65202d; background: #070707; }
+.about-page .legal-brand { color: #fff3f4; }
+.about-page .legal-nav a[aria-current="page"] { color: #fff3f4; }
+.about-main { max-width: 1330px; padding: 70px clamp(22px, 6vw, 92px) 90px; }
+.about-hero { position: relative; display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 30px; min-height: 430px; overflow: hidden; }
+.about-page .eyebrow { color: #ff7892; }
+.about-hero h1 { margin: 0; font-family: Impact, "Arial Black", sans-serif; font-size: clamp(72px, 12vw, 174px); font-style: italic; line-height: .8; letter-spacing: -.06em; }
+.about-hero h1 strong { display: inline-block; color: #ff3153; font-weight: inherit; transform: skew(-6deg) rotate(-3deg); text-shadow: 0 0 12px rgba(255,23,63,.9), 0 0 40px rgba(255,23,63,.55); }
+.about-intro { max-width: 440px; margin: 30px 0 0; color: #e4b7bf; font-size: 16px; }
+.about-disc { position: relative; display: grid; place-items: center; width: clamp(160px, 24vw, 300px); aspect-ratio: 1; border: 2px solid #ff3153; border-radius: 50%; background: repeating-conic-gradient(#ff3153 0deg 5deg, #100205 5deg 10deg); box-shadow: 0 0 22px rgba(255,23,63,.65); animation: about-spin 18s linear infinite; }
+.about-disc::before { content: ""; position: absolute; inset: 20%; border: 2px solid #ff3153; border-radius: 50%; background: #100205; }
+.about-disc span { position: relative; color: #fff3f4; font-size: 10px; font-weight: 800; line-height: 1.8; letter-spacing: .12em; text-align: center; }
+.about-star { position: absolute; top: 0; right: 33%; color: #ff3153; font-size: 65px; text-shadow: 0 0 18px #ff173f; }
+@keyframes about-spin { to { transform: rotate(360deg); } }
+.about-sections { border-top: 1px solid #65202d; }
+.talent-section { display: grid; grid-template-columns: 85px 1fr auto; align-items: start; gap: 24px; min-height: 230px; padding: 42px 0; border-bottom: 1px solid #65202d; scroll-margin-top: 20px; }
+.talent-section:target { background: linear-gradient(90deg, rgba(255,23,63,.13), transparent 70%); }
+.talent-number { color: #ff7892; font-size: 11px; font-weight: 800; letter-spacing: .1em; }
+.talent-section .eyebrow { margin: 0 0 8px; }
+.talent-section h2 { margin: 0 0 14px; font-family: Impact, "Arial Black", sans-serif; font-size: clamp(48px, 7vw, 96px); font-style: italic; line-height: .9; letter-spacing: -.04em; }
+.talent-section h2 span { color: #ff3153; text-shadow: 0 0 14px rgba(255,23,63,.8); }
+.talent-section p:last-child { max-width: 560px; margin: 0; color: #e4b7bf; font-size: 16px; }
+.talent-mark { color: #ff3153; font-size: clamp(40px, 6vw, 80px); line-height: 1; text-shadow: 0 0 15px rgba(255,23,63,.7); }
+.about-contact { margin: 42px 0 0; color: #e4b7bf; }
+.about-page .legal-footer { max-width: 1330px; border-color: #65202d; }
+.about-page .social-follow { border-color: #65202d; background-color: #070707; background-image: none; color: #fff3f4; }
+.about-page .social-follow a, .about-page .social-follow-title span { color: #ffb2bf; }
+.about-page .social-follow a:hover { color: #fff3f4; }
+.about-page .social-follow a:focus-visible, .about-page .social-rocket:focus-visible { outline-color: #ff7892; }
+@media (max-width: 700px) {
+  .about-main { padding-top: 45px; }
+  .about-hero { min-height: 370px; grid-template-columns: 1fr; }
+  .about-hero h1 { font-size: clamp(70px, 16vw, 112px); }
+  .about-disc { position: absolute; right: -35px; bottom: 8px; width: 140px; opacity: .7; }
+  .about-intro { position: relative; z-index: 1; max-width: 72%; font-size: 14px; }
+  .about-star { top: 0; right: 0; font-size: 45px; }
+  .talent-section { grid-template-columns: 40px minmax(0, 1fr) auto; gap: 10px; min-height: 200px; padding: 34px 0; }
+  .talent-section h2 { font-size: clamp(40px, 10vw, 65px); }
+  .talent-section p:last-child { font-size: 14px; }
+}
+@media (max-width: 430px) {
+  .talent-section { grid-template-columns: 30px minmax(0, 1fr); }
+  .talent-mark { grid-column: 2; justify-self: end; font-size: 32px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .about-disc { animation: none; }
+}
